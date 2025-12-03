@@ -1,0 +1,16 @@
+---
+title: "My Portfolio"
+author: "Billy FW"
+format: html
+editor: visual
+---
+#Introduction
+This is a collection of my work from PSY6422
+```{r}
+plot(cars)
+```
+
+Or perhaps I can offer a better visualization:
+```{r}
+plot(mtcars$mpg, mtcars$hp)
+```
